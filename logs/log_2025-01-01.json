@@ -1,0 +1,12 @@
+[
+    {
+        "user": "A",
+        "action": "login",
+        "duration": 5
+    },
+    {
+        "user": "B",
+        "action": "view",
+        "duration": 10
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "user": "A",
+        "action": "logout",
+        "duration": 2
+    },
+    {
+        "user": "C",
+        "action": "view",
+        "duration": 8
+    },
+    {
+        "user": "A",
+        "action": "login",
+        "duration": 6
+    }
+]
